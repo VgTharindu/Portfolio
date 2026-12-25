@@ -4,13 +4,13 @@ export const site = {
   url: "https://vgtharindu-portfolio.vercel.app",
   email: "vgtharindu165@gmail.com",
   github: "https://github.com/VgTharindu",
-  linkedin: "https://www.linkedin.com/in/tharindu-sampath-0b0158272",
+  linkedin: "https://www.linkedin.com/in/vgtharindu",
   w3fKey: "008d013b-0c6d-494b-bc53-46cbb825ec3c",
   photo: "/images/vg.jpg",
   cv: "/assets/Tharindu_Sampath_CV.pdf",
   socials: [
     ["Email", "✉", "mailto:vgtharindu165@gmail.com"],
-    ["LinkedIn", "in", "https://www.linkedin.com/in/tharindu-sampath-0b0158272"],
+    ["LinkedIn", "in", "https://www.linkedin.com/in/vgtharindu"],
     ["GitHub", "</>", "https://github.com/VgTharindu"],
     ["Facebook", "f", "https://www.facebook.com/share/1aWBQVcu1p/"],
     ["Instagram", "ig", "https://www.instagram.com/vgthrindu?igsh=d2puZTRpOHJ1NTBu"],
@@ -86,7 +86,7 @@ type P = { name: string; desc: string; stack: string[]; status: "Completed" | "I
 export const projects: P[] = [
   {
     name: "CareerNexus (Job Portal)",
-    desc: "lCareerNexus is an AI-powered campus recruitment platform built as my HND final project at SLIATE Labuduwa. The system provides three role-based portals — Student, Company, and Admin — where students can discover verified job listings and apply with AI-evaluated CVs, companies manage applicants through an intelligent Kanban pipeline, and administrators oversee platform analytics and governance. Built with React.js, Node.js, PostgreSQL, and Google Gemini AI. Deployed live on Vercel and Railway...",
+    desc: "CareerNexus is an AI-powered campus recruitment platform built as my HND final project at SLIATE Labuduwa. The system provides three role-based portals — Student, Company, and Admin — where students can discover verified job listings and apply with AI-evaluated CVs, companies manage applicants through an intelligent Kanban pipeline, and administrators oversee platform analytics and governance. Built with React.js, Node.js, PostgreSQL, and Google Gemini AI. Deployed live on Vercel and Railway...",
     stack: ["React.js", "Node.js", "PostgreSQL", "Google Gemini AI"], status: "Completed", featured: true, image: "/images/careernexus.png",
     live: "https://careernexus-vg.vercel.app/",
     linkedin: "https://www.linkedin.com/posts/vgtharindu_careernexus-fullstackdevelopment-reactjs-activity-7507722723427631104-oGcO?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEKV94QBrEzuOKrQUPFXo5gvmd7V_NKcd7c",
@@ -101,7 +101,7 @@ export const projects: P[] = [
   {
     name: "Portfolio Website",
     desc: "This portfolio you're viewing right now! A fully responsive personal portfolio built from scratch to showcase my skills and work.",
-    stack: ["HTML", "CSS", "JavaScript"], status: "In Progress", image: "/images/portfolio.png",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS"], status: "In Progress", image: "/images/portfolio.png",
     live: "https://vgtharindu-portfolio.vercel.app/",
   },
   {
@@ -129,3 +129,11 @@ export const projects: P[] = [
 
 // Skill tiles for the icon grid: [name, percent, icon key]
 
+
+// Visible on the page AND used for search/AI answers. Keep every answer true and up to date.
+export const faqs = [
+  ["Who is VG Tharindu Sampath?", "VG Tharindu Sampath, also known as vgtharindu, is a Software Engineer Intern at Rightmo Web Solutions (PVT) LTD and an HND in Information Technology undergraduate at SLIATE, Sri Lanka."],
+  ["What technologies does Tharindu Sampath work with?", `Tharindu works with ${techStack.join(", ")}. His tools include ${tools.join(", ")}.`],
+  ["What projects has Tharindu Sampath built?", "His projects include CareerNexus (an AI-powered campus recruitment platform), Learn.lk (a learning management system for A/L students), an E-Channeling System, MediQ (an antibiotics usage analysis system for hospitals) and a browser-based QR generator."],
+  ["How can I contact VG Tharindu Sampath?", `Email ${site.email}, or connect through LinkedIn (linkedin.com/in/vgtharindu) or GitHub (github.com/VgTharindu).`],
+];

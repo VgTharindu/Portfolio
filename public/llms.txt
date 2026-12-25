@@ -1,0 +1,21 @@
+# VG Tharindu Sampath (vgtharindu)
+
+> Software Engineer Intern at Rightmo Web Solutions (PVT) LTD and HND in Information Technology undergraduate at SLIATE, Sri Lanka.
+
+Also known as: Tharindu Sampath, VG Tharindu, vgtharindu.
+
+## Skills
+Java, JavaScript, React.js, Next.js, PHP, Laravel, MySQL, PostgreSQL, C#, HTML, CSS, Bootstrap, Tailwind CSS.
+
+## Projects
+- [CareerNexus](https://careernexus-vg.vercel.app/): AI-powered campus recruitment platform, HND final project
+- [MediQ](https://mediq.42web.io/karapitiya/?i=1): antibiotics usage analysis system for hospitals
+- [QR generator](https://vgtharindu.github.io/QR-Genarator/): browser-based QR code generator
+- Learn.lk: learning management system for A/L students
+- E-Channeling System: web-based doctor appointment booking
+
+## Links
+- [Portfolio](https://vgtharindu-portfolio.vercel.app/)
+- [LinkedIn](https://www.linkedin.com/in/vgtharindu)
+- [GitHub](https://github.com/VgTharindu)
+- Email: vgtharindu165@gmail.com
