@@ -23,7 +23,7 @@ export default function Projects() {
             <article className={`h-full glass group flex flex-col overflow-hidden transition hover:-translate-y-1 hover:border-cyan/50 ${p.featured ? "glass-feat" : ""}`}>
               <div className="relative aspect-[16/9] overflow-hidden bg-night">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={p.image} alt={p.name} className="h-full w-full object-cover object-top transition duration-500 group-hover:scale-105" />
+                <img src={p.image} alt={`${p.name}, a project by VG Tharindu Sampath`} loading="lazy" decoding="async" className="h-full w-full object-cover object-top transition duration-500 group-hover:scale-105" />
                 <span className={`absolute left-3 top-3 rounded-full px-3 py-1 text-xs font-semibold ${p.status === "Completed" ? "bg-cyan/90 text-night" : "bg-violet text-white"}`}>{p.status}</span>
                 {p.featured && <span className="feat-pill absolute right-3 top-3">★ Featured</span>}
               </div>

@@ -25,7 +25,7 @@ export default function Contact() {
 
   const field = "mt-1.5 w-full rounded-xl border border-sky/30 bg-[#0a1245]/60 px-4 py-3 text-white outline-none transition placeholder:text-white/35 focus:border-cyan";
   const items = [
-    [FiMail, "Email", "vgtharindu165@email.com", `mailto:${site.email}`],
+    [FiMail, "Email", site.email, `mailto:${site.email}`],
     [FiLinkedin, "LinkedIn", "linkedin.com/in/vgtharindu", "https://www.linkedin.com/in/vgtharindu"],
     [FiGithub, "GitHub", "github.com/VgTharindu", site.github],
     [FiMapPin, "Location", "Sri Lanka", ""],

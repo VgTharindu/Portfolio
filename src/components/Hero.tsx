@@ -34,7 +34,7 @@ export default function Hero() {
       <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-8 px-6 lg:grid-cols-[1.1fr_.9fr]">
         <div>
           <p className="rise font-display text-4xl font-semibold sm:text-5xl">Hi, I&apos;m</p>
-          <h1 style={{ animationDelay: "90ms" }} className="rise font-display grad-text -mt-1 pb-2 text-6xl font-bold leading-[1.05] tracking-tight sm:text-7xl xl:text-8xl">Vg Tharindu</h1>
+          <h1 style={{ animationDelay: "90ms" }} className="rise font-display grad-text -mt-1 pb-2 text-6xl font-bold leading-[1.05] tracking-tight sm:text-7xl xl:text-8xl">Vg Tharindu<span className="mt-2 block text-base font-medium leading-snug tracking-normal text-white [text-shadow:0_1px_8px_rgba(5,10,40,.9)] sm:text-lg" style={{ WebkitTextFillColor: "currentColor" }}>VG Tharindu Sampath, Software Engineer</span></h1>
           <p style={{ animationDelay: "180ms" }} className="rise mt-3 h-8 text-xl font-medium text-white/95 sm:text-2xl"><span className="text-amber">&gt;</span> {typed}<span className="animate-pulse text-amber">|</span></p>
           <p style={{ animationDelay: "270ms" }} className="rise font-script mt-6 text-3xl sm:text-5xl"><span className="text-white/90">Code with purpose, </span><span className="text-sky">build with passion</span></p>
           <p style={{ animationDelay: "360ms" }} className="rise mt-5 max-w-lg leading-relaxed text-white/85">
@@ -61,7 +61,7 @@ export default function Hero() {
           <div className="ring spin-slow left-1/2 top-[8%] h-[78%] w-[78%] -translate-x-1/2 opacity-90" aria-hidden />
           <div className="absolute left-1/2 top-[14%] h-[66%] w-[66%] -translate-x-1/2 rounded-full bg-gradient-to-b from-sky/35 to-violet/25 blur-2xl" aria-hidden />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/hero-cutout.webp" alt="Vg Tharindu" className="portrait absolute inset-x-0 bottom-0 mx-auto h-[100%] w-auto max-w-none" />
+          <img src="/images/hero-cutout.webp" alt="VG Tharindu Sampath, software engineer from Sri Lanka" fetchPriority="high" className="portrait absolute inset-x-0 bottom-0 mx-auto h-[100%] w-auto max-w-none" />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/images/signature.png" alt="Tharindu signature" className="sign pointer-events-none absolute -right-4 bottom-16 hidden w-[300px] xl:block" />
         </div>

@@ -2,25 +2,25 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import "./globals.css";
 import { site } from "@/data/content";
-
-const desc = "VG Tharindu Sampath — Software Engineering undergraduate at SLIATE, Sri Lanka. Specializing in Java, Flutter, Web Development, and Mobile Apps. Open to internships and collaborations.";
+import { title, description, jsonLd } from "@/data/seo";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "VG Tharindu Sampath | Software Engineer & IT Undergraduate | Sri Lanka", template: `%s | ${site.short}` },
-  description: desc,
-  keywords: ["Tharindu Sampath", "software engineer", "Sri Lanka", "Java developer", "Next.js", "portfolio", "SLIATE"],
+  title: { default: title, template: `%s | ${site.short}` },
+  description,
+  applicationName: site.name,
+  authors: [{ name: site.name, url: site.url }],
+  creator: site.name,
   verification: { google: "oSicZdgMijuExzE4pqUIXB-My5kPp7Va0zoti-0Lbv0" },
-  icons: { icon: "/cropped_circle_image.png" },
+  icons: { icon: "/icon-192.png", apple: "/apple-icon.png" },
   alternates: { canonical: "/" },
-  openGraph: { title: `${site.name} | Software Engineer`, description: desc, url: site.url, siteName: site.short, type: "website", images: ["/og-image.png"] },
-  twitter: { card: "summary_large_image", title: `${site.name} | Software Engineer`, description: desc, images: ["/og-image.png"] },
-};
-
-const jsonLd = {
-  "@context": "https://schema.org", "@type": "Person", name: site.name, url: site.url,
-  jobTitle: "Software Engineer Intern", email: "vgtharindu165@gmail.com", worksFor: { "@type": "Organization", name: "Rightmo Web Solutions (PVT) LTD" },
-  sameAs: [site.github, site.linkedin],
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
+  openGraph: {
+    title, description, url: "/", siteName: site.name, type: "profile", locale: "en_US",
+    firstName: "Tharindu", lastName: "Sampath", username: "vgtharindu",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: `${site.name}, Software Engineer` }],
+  },
+  twitter: { card: "summary_large_image", title, description, images: ["/og-image.png"] },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
