@@ -13,7 +13,7 @@ export const jsonLd = {
     {
       "@type": "Person", "@id": `${site.url}/#person`,
       name: site.name, alternateName: ["Tharindu Sampath", "vgtharindu", "VG Tharindu", "Vg Tharindu"],
-      url: `${site.url}/`, image: `${site.url}/og-image.png`, description,
+      url: `${site.url}/`, image: `${site.url}/images/vg-tharindu-sampath.jpg`, description,
       jobTitle: "Software Engineer Intern", email: `mailto:${site.email}`,
       worksFor: { "@type": "Organization", name: "Rightmo Web Solutions (PVT) LTD" },
       affiliation: { "@type": "CollegeOrUniversity", name: "Sri Lanka Institute of Advanced Technological Education (SLIATE)" },
