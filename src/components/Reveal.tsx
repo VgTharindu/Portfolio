@@ -9,9 +9,9 @@ export default function Reveal({ children, delay = 0, className = "" }: { childr
     if (!("IntersectionObserver" in window)) { el.classList.add("in"); return; }
     const io = new IntersectionObserver(([en]) => {
       if (en.isIntersecting) { el.classList.add("in"); io.disconnect(); }
-    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+    }, { rootMargin: "0px 0px 160px 0px" });
     io.observe(el);
     return () => io.disconnect();
   }, []);
-  return <div ref={ref} className={`reveal ${className}`} style={{ transitionDelay: `${delay}ms` }}>{children}</div>;
+  return <div ref={ref} className={`reveal ${className}`} style={{ transitionDelay: `${delay / 2}ms` }}>{children}</div>;
 }
