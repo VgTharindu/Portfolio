@@ -31,7 +31,7 @@ export default function Nav() {
   }, []);
 
   return (
-    <header className={`fixed inset-x-0 top-0 z-40 transition ${scrolled ? "bg-[#050a2b]/75 backdrop-blur-xl" : ""}`}>
+    <header className={`fixed inset-x-0 top-0 z-40 transition ${open ? "bg-[#050a2b]/95 backdrop-blur-xl" : scrolled ? "bg-[#050a2b]/75 backdrop-blur-xl" : ""}`}>
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         <a href="#top" className="font-display text-2xl font-bold tracking-tight">Vg<span className="grad-text">.dev</span></a>
         <ul className="hidden items-center gap-1 text-sm lg:flex">
@@ -44,12 +44,12 @@ export default function Nav() {
           ))}
         </ul>
         <div className="hidden lg:block"><button onClick={() => setCv(true)} className="pill pill-violet pill-sm"><FiDownload /> Download CV</button></div>
-        <button aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)} className="text-2xl lg:hidden">{open ? "✕" : "☰"}</button>
+        <button aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)} className="-mr-2 grid h-11 w-11 place-items-center text-2xl lg:hidden">{open ? "✕" : "☰"}</button>
       </nav>
       {open && (
-        <ul className="glass mx-4 mb-3 flex flex-col gap-1 p-3 lg:hidden">
+        <ul className="glass mx-4 mb-3 !bg-[#070d36] flex max-h-[calc(100svh-6rem)] flex-col gap-1 overflow-y-auto p-3 lg:hidden">
           {links.map(([l, id, Icon]) => (
-            <li key={id}><a onClick={() => setOpen(false)} href={`#${id}`} className="flex items-center gap-3 rounded-xl px-4 py-2.5 hover:bg-white/10"><Icon /> {l}</a></li>
+            <li key={id}><a onClick={() => setOpen(false)} href={`#${id}`} className="flex items-center gap-3 rounded-xl px-4 py-3 hover:bg-white/10"><Icon /> {l}</a></li>
           ))}
           <li><button onClick={() => { setOpen(false); setCv(true); }} className="pill pill-violet mt-2 w-full"><FiDownload /> Download CV</button></li>
         </ul>

@@ -13,7 +13,7 @@ export default function Projects() {
   const [more, setMore] = useState<string | null>(null);
     return (
     <section id="projects" className="scroll-mt-20">
-      <div className="mx-auto max-w-7xl px-6 py-16">
+      <div className="mx-auto max-w-7xl px-6 py-12 sm:py-16">
         <div>
           <SectionTitle icon={<FiFolder />} title="My Projects" sub="A selection of projects built while learning and growing. Click links to explore each project." />
         </div>
@@ -31,7 +31,7 @@ export default function Projects() {
                 <h3 className="text-lg font-semibold">{p.name}</h3>
                 <p className={`mt-2 text-sm leading-relaxed text-white/75 ${more === p.name ? "" : "line-clamp-3"}`}>{p.desc}</p>
                 {p.desc.length > 160 && (
-                  <button onClick={() => setMore(more === p.name ? null : p.name)} className="mt-1 self-start text-xs text-cyan">{more === p.name ? "Show less" : "Read more"}</button>
+                  <button onClick={() => setMore(more === p.name ? null : p.name)} className="mt-1 self-start py-1 text-xs text-cyan">{more === p.name ? "Show less" : "Read more"}</button>
                 )}
                 <div className="mt-3 flex flex-1 flex-wrap content-start gap-1.5">{p.stack.map((s) => <span key={s} className="stack-tag">{s}</span>)}</div>
                 <div className="proj-actions mt-4">

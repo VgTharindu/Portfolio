@@ -8,7 +8,7 @@ import { about as a, experience as e } from "@/data/content";
 export default function About() {
   return (
     <section id="about" className="scroll-mt-20">
-      <div className="mx-auto grid max-w-7xl gap-10 px-6 py-16 lg:grid-cols-[1.1fr_.9fr_1fr]">
+      <div className="mx-auto grid max-w-7xl gap-10 px-6 py-12 max-lg:[&>*]:min-w-0 sm:py-16 lg:grid-cols-[1.1fr_.9fr_1fr]">
         <div>
           <SectionTitle icon={<FiUser />} title="About Me" />
           <Reveal delay={80}><div className="space-y-4 leading-relaxed text-white/85">
@@ -29,7 +29,7 @@ export default function About() {
               <i className="h-3 w-3 rounded-full bg-[#ff5f57]" /><i className="h-3 w-3 rounded-full bg-[#febc2e]" /><i className="h-3 w-3 rounded-full bg-[#28c840]" />
               <span className="ml-2 text-xs text-mute">tharindu.json</span>
             </div>
-            <pre className="overflow-x-auto p-4 font-mono text-[12px] leading-5 text-[#7fe3ff]">{a.json}</pre>
+            <pre className="overflow-x-auto p-4 font-mono text-[11px] sm:text-[12px] leading-5 text-[#7fe3ff]">{a.json}</pre>
           </div>
         </div></Reveal>
 

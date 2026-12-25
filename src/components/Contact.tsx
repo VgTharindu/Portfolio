@@ -23,7 +23,7 @@ export default function Contact() {
     } catch { setState("error"); }
   }
 
-  const field = "mt-1.5 w-full rounded-xl border border-sky/30 bg-[#0a1245]/60 px-4 py-3 text-white outline-none transition placeholder:text-white/35 focus:border-cyan";
+  const field = "mt-1.5 w-full rounded-xl border border-sky/30 bg-[#0a1245]/60 px-4 py-3 text-white outline-none transition max-lg:text-base placeholder:text-white/35 focus:border-cyan";
   const items = [
     [FiMail, "Email", site.email, `mailto:${site.email}`],
     [FiLinkedin, "LinkedIn", "linkedin.com/in/vgtharindu", "https://www.linkedin.com/in/vgtharindu"],
@@ -32,12 +32,12 @@ export default function Contact() {
   ] as const;
   return (
     <section id="contact" className="scroll-mt-20">
-      <div className="mx-auto max-w-7xl px-6 pb-4 pt-16">
-        <Reveal><div className="glass relative isolate grid gap-10 overflow-hidden p-8 lg:grid-cols-2 lg:p-12">
+      <div className="mx-auto max-w-7xl px-6 pb-4 pt-12 sm:pt-16">
+        <Reveal><div className="glass relative isolate grid gap-10 overflow-hidden p-5 sm:p-8 lg:grid-cols-2 lg:p-12">
           <div className="contact-bg" aria-hidden />
           <div className="relative z-10 min-w-0">
             <FiSend className="mb-4 text-6xl text-cyan drop-shadow-[0_0_18px_rgba(34,211,255,.7)]" />
-            <h2 className="font-display text-3xl font-semibold sm:text-4xl">Let&apos;s Build Something Together</h2>
+            <h2 className="whitespace-nowrap font-display text-[length:min(2.25rem,calc((100vw-5.75rem)/14))] font-semibold lg:text-[length:min(2.25rem,2.8vw)]">Let&apos;s Build Something Together</h2>
             <p className="mt-4 max-w-md leading-relaxed text-white/80">Open to internship opportunities, collaborations, and exciting projects. Whether you have a question or just want to say hi — my inbox is always open!</p>
             <div className="mt-6 space-y-3">
               {items.map(([Icon, l, v, h]) => {

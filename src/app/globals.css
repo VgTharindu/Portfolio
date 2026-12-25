@@ -63,6 +63,11 @@ body {
   --bx: linear-gradient(to right, transparent 0%, #000 45%); --by: linear-gradient(to bottom, #000 45%, transparent 100%);
   -webkit-mask-image: var(--bx), var(--by); -webkit-mask-composite: source-in; mask-image: var(--bx), var(--by); mask-composite: intersect; }
 
+@media (max-width:1023px) {
+  .hero-bg { width:100%; height:62%; --bx: linear-gradient(#000, #000); --by: linear-gradient(to bottom, #000 40%, transparent 100%); }
+  .proj-btn { min-height:40px; padding-inline:15px; }
+}
+
 /* ── Hero portrait: glowing ring behind a soft-edged photo ── */
 .ring { position:absolute; border-radius:9999px; background:conic-gradient(from 210deg,#19d3ff,#2f6bff,#8b3dff,#19d3ff); -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px)); mask:radial-gradient(farthest-side,transparent calc(100% - 4px),#000 calc(100% - 3px)); filter:drop-shadow(0 0 14px rgba(34,211,255,.8)); }
 .portrait {
