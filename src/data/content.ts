@@ -12,7 +12,7 @@ export const site = {
     ["Email", "✉", "mailto:vgtharindu165@gmail.com"],
     ["LinkedIn", "in", "https://www.linkedin.com/in/vgtharindu"],
     ["GitHub", "</>", "https://github.com/VgTharindu"],
-    ["Facebook", "f", "https://www.facebook.com/share/1aWBQVcu1p/"],
+    ["Facebook", "f", "https://www.facebook.com/vgtharindu"],
     ["Instagram", "ig", "https://www.instagram.com/vgthrindu?igsh=d2puZTRpOHJ1NTBu"],
     ["X", "𝕏", "https://x.com/VgTharindu54513"],
   ],
