@@ -21,14 +21,14 @@ const icons: Record<string, [React.ElementType, string]> = {
 
 function Tiles({ names }: { names: string[] }) {
   return (
-    <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 xl:grid-cols-4">
+    <div className="grid grid-cols-3 gap-2 sm:gap-3 xl:grid-cols-4">
       {names.map((name, i) => {
         const [Icon, color] = icons[name];
         return (
           <Reveal key={name} delay={(i % 4) * 70} className="h-full">
-            <div className="skill-tile glass flex h-full flex-col items-center gap-2.5 px-3 py-5 text-center">
-              <Icon className="skill-icon text-4xl" style={{ color }} />
-              <p className="text-sm font-medium">{name}</p>
+            <div className="skill-tile glass flex h-full flex-col items-center gap-2 px-1 py-3.5 text-center sm:gap-2.5 sm:px-3 sm:py-5">
+              <Icon className="skill-icon text-3xl sm:text-4xl" style={{ color }} />
+              <p className="text-xs font-medium sm:text-sm">{name}</p>
             </div>
           </Reveal>
         );
@@ -40,7 +40,7 @@ function Tiles({ names }: { names: string[] }) {
 export default function Skills() {
   return (
     <section id="skills" className="scroll-mt-20">
-      <div className="mx-auto grid max-w-7xl items-start gap-10 px-6 py-16 lg:grid-cols-[1.35fr_.65fr]">
+      <div className="mx-auto grid max-w-7xl items-start gap-10 px-6 py-12 max-lg:[&>*]:min-w-0 sm:py-16 lg:grid-cols-[1.35fr_.65fr]">
         <div>
           <SectionTitle icon={<FiZap />} title="My Skills" sub="Technologies and tools I work with to bring ideas to life." />
           <h3 className="mb-3 text-sm font-medium text-mute">Technologies</h3>
