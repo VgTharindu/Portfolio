@@ -62,7 +62,7 @@ export default function Hero() {
           <div className="ring spin-slow left-1/2 top-[8%] aspect-square w-[min(84%,22rem)] -translate-x-1/2 opacity-90 lg:aspect-auto lg:h-[78%] lg:w-[78%]" aria-hidden />
           <div className="absolute left-1/2 top-[14%] h-[66%] w-[66%] -translate-x-1/2 rounded-full bg-gradient-to-b from-sky/35 to-violet/25 blur-2xl" aria-hidden />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/hero-cutout-sm.webp" alt="VG Tharindu Sampath, software engineer from Sri Lanka" fetchPriority="high" width={676} height={1200} className="portrait absolute inset-x-0 bottom-0 mx-auto h-[100%] w-auto max-w-none" />
+          <img src="/images/hero-cutout.webp" alt="VG Tharindu Sampath, software engineer from Sri Lanka" fetchPriority="high" width={941} height={1671} className="portrait absolute inset-x-0 bottom-0 mx-auto h-[100%] w-auto max-w-none" />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/images/signature.webp" alt="Tharindu signature" width={600} height={223} decoding="async" className="sign pointer-events-none absolute bottom-10 right-0 block w-[170px] sm:w-[230px] lg:hidden xl:-right-4 xl:bottom-16 xl:block xl:w-[300px]" />
         </div>
