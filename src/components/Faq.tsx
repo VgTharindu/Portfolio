@@ -1,7 +1,25 @@
 import { FiHelpCircle } from "react-icons/fi";
 import SectionTitle from "./SectionTitle";
 import Reveal from "./Reveal";
-import { faqs } from "@/data/content";
+import { faqs, site } from "@/data/content";
+
+// text shown in an answer -> where a click goes
+const links: Record<string, string> = {
+  [site.email]: `mailto:${site.email}`,
+  "linkedin.com/in/vgtharindu": site.linkedin,
+  "github.com/VgTharindu": site.github,
+};
+const pattern = new RegExp(`(${Object.keys(links).map((k) => k.replace(/[.]/g, "\\.")).join("|")})`);
+
+function withLinks(text: string) {
+  return text.split(pattern).map((part) =>
+    links[part] ? (
+      <a key={part} href={links[part]} target={part === site.email ? undefined : "_blank"} rel="noopener noreferrer" className="break-all text-cyan underline underline-offset-2 hover:text-white">{part}</a>
+    ) : (
+      part
+    ),
+  );
+}
 
 export default function Faq() {
   return (
@@ -13,7 +31,7 @@ export default function Faq() {
             <Reveal key={q} delay={(i % 2) * 90}>
               <article className="glass p-5">
                 <h3 className="font-semibold">{q}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-white/80">{a}</p>
+                <p className="mt-2 text-sm leading-relaxed text-white/80">{withLinks(a)}</p>
               </article>
             </Reveal>
           ))}

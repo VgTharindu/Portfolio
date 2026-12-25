@@ -100,9 +100,10 @@ export const projects: P[] = [
   },
   {
     name: "Portfolio Website",
-    desc: "This portfolio you're viewing right now! A fully responsive personal portfolio built from scratch to showcase my skills and work.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS"], status: "In Progress", image: "/images/portfolio.png",
+    desc: "My personal portfolio, redesigned and rebuilt with Next.js. A responsive single-page site with a modern hero section, smooth scroll animations, in-page CV preview, a working contact form, and SEO with structured data. Deployed on Vercel.",
+    stack: ["Next.js", "React.js", "TypeScript", "Tailwind CSS", "Vercel"], status: "In Progress", image: "/images/portfolio-nextjs.png",
     live: "https://vgtharindu-portfolio.vercel.app/",
+    linkedin: "https://lnkd.in/p/gc9b4YMR",
   },
   {
     name: "E-Channeling System",
